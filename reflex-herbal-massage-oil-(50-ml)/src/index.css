@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #FAF8F5;
+  --color-surface-container: #FFFFFF;
+  --color-surface-container-low: #F2F0ED;
+  --color-primary: #2D4739;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #CCEAD6;
+  --color-on-primary-container: #062014;
+  --color-secondary: #D4A373;
+  --color-on-secondary: #2C1600;
+  --color-secondary-container: #FFEEE0;
+  --color-on-secondary-container: #482904;
+  --color-accent-sale: #C1121F;
+  --color-on-accent-sale: #FFFFFF;
+  --color-botanical-sage: #E9EDC9;
+  --color-botanical-sand: #FAEDCD;
+  --color-on-surface: #1B1C1A;
+  --color-on-surface-variant: #424844;
+  --color-outline: #727973;
+  --color-outline-variant: #C2C8C2;
+
+  --font-display: "Cormorant", "Noto Sans Devanagari", Georgia, serif;
+  --font-headline: "Cormorant", "Noto Sans Devanagari", Georgia, serif;
+  --font-title: "PT Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-body: "PT Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-label: "PT Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-mono: "PT Mono", monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.wheel-spin-transition {
+  transition-property: transform;
+  transition-duration: 3200ms;
+  transition-timing-function: cubic-bezier(0.15, 0.85, 0.25, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wheel-spin-transition {
+    transition-duration: 300ms;
+  }
+}
